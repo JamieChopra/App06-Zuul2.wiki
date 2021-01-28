@@ -1,17 +1,27 @@
 # App06: Zuul Game Console Application
 ## Description (10 Marks)
+
+## Introduction
 An ancient dragon Femto: The eternal has been awoken ready to destroy the city. You wake up in a dusty cave set with the objective of exploring to defeat the dragon. Many treacherous beasts will stand in the way and sacrifice their lives for the dragon, however you will overcome your fears and become a hero.
+
+## Objective
+Your objective is to search every room and look for the items that will assist you in defeating Femto: The eternal. On your journey you will encounter several other entities that you will engage in combat with and have to overcome first. 
+
+You have 3 stats that will be utilised during combat:
+1. Health - Absorbs enemy entity damage.
+2. Damage - Hurts enemy entities (necessary in order to defeat them)
+3. Energy - Energy is required when using your combat commands, Attack uses 20 energy and defending uses 10 energy.
 
 ## Items
 1. Sword - The sword increases outgoing damage to 35
 2. Armour - Armour increases health to 200
 3. Dragonsbane - Reduces Femto: The eternals health and fighting power drastically.
 
-##Game Commands
-1.help - lists the available game commands.
-2.go north, east, south, west - used to move throughout the map in each direction.
-3.search - searches the room you are currently in for items.
-4.quit - terminates the program.
+## Game Commands
+1. help - lists the available game commands.
+2. go north, east, south, west - used to move throughout the map in each direction.
+3. search - searches the room you are currently in for items.
+4. quit - terminates the program.
 
 ## Combat Commands
 1. Attack - Deals 10 outgoing damage when in combat.
@@ -22,8 +32,8 @@ An ancient dragon Femto: The eternal has been awoken ready to destroy the city. 
 ## Map
 ![Map](https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
 
-* [GitHub Repository]
-(https://github.com/tvall43/open-adventure)   
+## GitHub Repository
+https://github.com/tvall43/open-adventure   
 
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  

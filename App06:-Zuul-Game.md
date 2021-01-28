@@ -66,4 +66,8 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
-*An evaluation with list of at least 5 ways the game can be improved or extended.*
+1. An improvement that would greatly benefit the game is a printable map listed as a command, this would prevent the necessity of opening the wiki and looking at the image whilst navigating throughout the map whilst playing the game.
+2. To further the performance of the game the addition of new items and rooms could be implemented, items such as a key could be discovered in a different room, the key item would have to be used to unlock the door to Femto: The eternal and without the key you could not engage in combat with him.
+3. In the future the game could be developed into a 2D game with movement keys, this would produce a visual representation for the users to enjoy, the graphics could be created via pixel art and fight interaction could be similar to how a Pokemon game works.
+4.
+5.

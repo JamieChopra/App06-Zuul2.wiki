@@ -48,9 +48,30 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 02 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 03 | Wrong Direction | "Go Home" from valley | Go where? message |  | |    
+| 01 | Search starting Room  | "search" in Starting Room | Pick up sword |  | |    
+| 02 | West from Cave dwelling | "go west" from Cave dwelling | Go where? |  | |    
+| 03 | South from Cave dwelling | "go south" from Cave dwelling | Entered combat with looting bandits |  | |   
+| 04 | Attack Looting Bandits  | "Attack" in combat | Looting Bandits die |  | |    
+| 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |  | |    
+| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 11 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 14 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 17 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 19 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 20 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 21 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 20 | West from Valley | "Go West" from valley | No exit message |  | |    
+| 21 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.
 These walkthroughs should include*

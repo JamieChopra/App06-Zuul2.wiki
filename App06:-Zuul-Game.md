@@ -66,8 +66,13 @@ These walkthroughs should include*
 ## Programming Issues (20 marks for 10 issues)
 *Each member of the team must have posted at least 3 issues and a total of 10 issues*
 ## Application Evaluation (10 Marks for 5 improvements)
+
 1. An improvement that would greatly benefit the game is a printable map listed as a command, this would prevent the necessity of opening the wiki and looking at the image whilst navigating throughout the map whilst playing the game.
+
 2. To further the performance of the game the addition of new items and rooms could be implemented, items such as a key could be discovered in a different room, the key item would have to be used to unlock the door to Femto: The eternal and without the key you could not engage in combat with him.
+
 3. In the future the game could be developed into a 2D game with movement keys, this would produce a visual representation for the users to enjoy, the graphics could be created via pixel art and fight interaction could be similar to how a Pokemon game works.
-4.
-5.
+
+4. An energy gauntlet item could be added to the game in which increases your base energy from 100 to 200, this would help the user when in combat as they will not be required to use the 'Rest' combat command whilst fighting the larger bosses.
+
+5. A method could be added to the command list in which prints your current position on the map, this would prevent confusion from the user when navigating through the semi-complex map that has been created. It will also assist the user with becoming familiar with the map to encourage the user to replay the game.

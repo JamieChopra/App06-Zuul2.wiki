@@ -53,14 +53,14 @@ The design must be an extension of this basic design.
 | 03 | South from Cave dwelling | "go south" from Cave dwelling | Entered combat with looting bandits |  | |   
 | 04 | Attack Looting Bandits  | "Attack" in combat | Looting Bandits die |  | |    
 | 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |  | |    
-| 06 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 07 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 08 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 09 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 10 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 11 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 12 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 13 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
+| 06 | East from Groggs Lair | "go east" from Groggs lair | Entered combat with Grogg |  | |  
+| 07 | Attack Grogg  | "Attack" in combat | Groggs health decreases by 35 |  | |    
+| 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 |  | |    
+| 09 | Rest | "Rest" in combat | Players energy is restored to 100 |  | |  
+| 10 | Attack Grogg until he dies  | "Attack" in combat | Prints message stating that Grogg has died |  | |    
+| 11 | North from Grogg: King of trolls | "go north" Grogg: King of trolls | You have now entered Groggs treasure room |  | |    
+| 12 | Search Groggs treasure room | "search" in Groggs treasure room | Found armour |  | |  
+| 13 | West from Looting Bandits | "go west" from Looting Bandits | Now standing in the temple of chosen |  | |    
 | 14 | West from Valley | "Go West" from valley | No exit message |  | |    
 | 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
 | 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    

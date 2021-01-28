@@ -9,7 +9,11 @@ An ancient dragon Femto: The eternal has been awoken ready to destroy the city. 
 
 ## Map
 ![Map](https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
+
 ## Combat commands
+Attack - Deals 10 outgoing damage when in combat.
+Defend - Halves incoming damage and increases health by 20.
+Rest - Restores energy to 100.
 
 * [GitHub Repository]
 (https://github.com/tvall43/open-adventure)   

@@ -1,5 +1,15 @@
 # App06: Zuul Game Console Application
 ## Description (10 Marks)
+An ancient dragon Femto: The eternal has been awoken ready to destroy the city. You wake up in a dusty cave set with the objective of exploring to defeat the dragon. Many treacherous beasts will stand in the way and sacrifice their lives for the dragon, however you will overcome your fears and become a hero.
+
+## Items
+1. Sword - The sword increases outgoing damage to 35
+2. Armour - Armour increases health to 200
+3. Dragonsbane - Reduces Femto: The eternals health and fighting power drastically.
+
+## Map
+(https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
+## Combat commands
 
 * [GitHub Repository](https://github.com/tvall43/open-adventure)   
 

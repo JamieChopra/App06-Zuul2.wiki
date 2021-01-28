@@ -7,7 +7,13 @@ An ancient dragon Femto: The eternal has been awoken ready to destroy the city. 
 2. Armour - Armour increases health to 200
 3. Dragonsbane - Reduces Femto: The eternals health and fighting power drastically.
 
-## Combat commands
+##Game Commands
+1.help - lists the available game commands.
+2.go north, east, south, west - used to move throughout the map in each direction.
+3.search - searches the room you are currently in for items.
+4.quit - terminates the program.
+
+## Combat Commands
 1. Attack - Deals 10 outgoing damage when in combat.
 2. Defend - Halves incoming damage and increases health by 20.
 3. Rest - Restores energy to 100.

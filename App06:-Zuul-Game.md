@@ -14,6 +14,7 @@ An ancient dragon Femto: The eternal has been awoken ready to destroy the city. 
 1. Attack - Deals 10 outgoing damage when in combat.
 2. Defend - Halves incoming damage and increases health by 20.
 3. Rest - Restores energy to 100.
+4. Use - After equipping Dragonsbane, you can Use it in combat whilst fighting the dragon.
 
 * [GitHub Repository]
 (https://github.com/tvall43/open-adventure)   

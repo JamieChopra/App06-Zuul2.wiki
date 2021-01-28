@@ -60,17 +60,17 @@ The design must be an extension of this basic design.
 | 10 | Attack Grogg until he dies  | "Attack" in combat | Prints message stating that Grogg has died |  | |    
 | 11 | North from Grogg: King of trolls | "go north" Grogg: King of trolls | You have now entered Groggs treasure room |  | |    
 | 12 | Search Groggs treasure room | "search" in Groggs treasure room | Found armour |  | |  
-| 13 | West from Looting Bandits | "go west" from Looting Bandits | Now standing in the temple of chosen |  | |    
-| 14 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 15 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 16 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 17 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 18 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 19 | South from Valley  | "Go South" from valley | Enter Slit |  | |    
-| 20 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 21 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
-| 20 | West from Valley | "Go West" from valley | No exit message |  | |    
-| 21 | Wrong Direction | "Go Home" from valley | Go where? message |  | |  
+| 13 | West from Looting Bandits | "go west" from Looting Bandits | Now standing in the temple of the chosen |  | |    
+| 14 | South from Temple of the chosen | "go south" from Temple of the chosen | Now in combat with Femtos disciples |  | |    
+| 15 | Kill Femtos Disciples | "Attack" Femtos Disciples | You have defeated Femtos disciples |  | |  
+| 16 | West from Femtos disciples  | "go west" from Femtos disciples | Now standing before Roman: The head disciple |  | |    
+| 17 | Kill Roman: The head disciple | "Attack" Roman: The head disciple | Defeated Roman: The head disciple |  | |    
+| 18 | West from Roman: The head disciple | "west" from Roman: The head disciple | Now in femtos lair |  | |  
+| 19 | Search Femtos Lair  | "search" Femtos lair | Found dragonsbane |  | |    
+| 20 | South from Femtos disciples | "go south" from Femtos disciples | Combat with samithius |  | |    
+| 21 | Kill Samithius | "Attack" Samithius | You have defeated Samithius |  | |  
+| 20 | Use Dragonsbane on femtos | "Use" in Femto: the eternal room | Femtos health decreases to 100 |  | |    
+| 21 | Kill Femto: The eternal | "Attack" Femto: The eternal | Prints end screen message and final score |  | |  
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.

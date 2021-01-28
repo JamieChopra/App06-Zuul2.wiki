@@ -33,7 +33,7 @@ You have 3 stats that will be utilised during combat:
 ![Map](https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
 
 ## GitHub Repository
-https://github.com/tvall43/open-adventure   
+https://github.com/JamieChopra/App06-Zuul2  
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)

@@ -8,10 +8,11 @@ An ancient dragon Femto: The eternal has been awoken ready to destroy the city. 
 3. Dragonsbane - Reduces Femto: The eternals health and fighting power drastically.
 
 ## Map
-(https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
+![Map](https://github.com/JamieChopra/App06-Zuul2/blob/main/Design%20for%20game.png)
 ## Combat commands
 
-* [GitHub Repository](https://github.com/tvall43/open-adventure)   
+* [GitHub Repository]
+(https://github.com/tvall43/open-adventure)   
 
 ## User Requirements
 You have been tasked with creating a new small version of Zuul to use as proof of concept.  

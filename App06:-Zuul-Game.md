@@ -37,8 +37,7 @@ https://github.com/JamieChopra/App06-Zuul2
 
 ## Software Design
 ### UML Use Case Diagram (20 Marks for 10 use cases)
-*The student should add a use case diagram summarising the functionality of the game* 
-![Use Case Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06%20Use%20Cases.jpg)  
+![Use Case Diagram](https://github.com/JamieChopra/App06-Zuul2/blob/main/UML%20Use%20Case%20Diagram.png)  
 ### UML Class Diagram (20 marks for 10 classes)
 ![Class Diagram](https://github.com/JamieChopra/App06-Zuul2/blob/main/UML%20Class%20Diagram.png)
 

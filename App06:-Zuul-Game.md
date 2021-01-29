@@ -48,11 +48,11 @@ The design must be an extension of this basic design.
 *Each member of the team must product at least 10 Black Box tests and a minimum of 20 in total*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|    
-| 01 | Search starting Room  | "search" in Starting Room | Pick up sword |  | |    
-| 02 | West from Cave dwelling | "go west" from Cave dwelling | Go where? |  | |    
-| 03 | South from Cave dwelling | "go south" from Cave dwelling | Entered combat with looting bandits |  | |   
-| 04 | Attack Looting Bandits  | "Attack" in combat | Looting Bandits die |  | |    
-| 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |  | |    
+| 01 | Search starting Room  | "search" in Starting Room | Pick up sword | "You have found a sword." | |    
+| 02 | West from Cave dwelling | "go west" from Cave dwelling | There is no door | "There is no door!" | |    
+| 03 | South from Cave dwelling | "go south" from Cave dwelling | Entered combat with Looting Bandits | "You have entered combat with Looting Bandits"| |   
+| 04 | Attack Looting Bandits  | "Attack" in combat | Looting Bandits die | "You have defeated Looting Bandits" | Score also increases by 100 |    
+| 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |"You are in a room containing a foul odour with bones littered around."| |    
 | 06 | East from Groggs Lair | "go east" from Groggs lair | Entered combat with Grogg |  | |  
 | 07 | Attack Grogg  | "Attack" in combat | Groggs health decreases by 35 |  | |    
 | 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 |  | |    

@@ -53,9 +53,9 @@ The design must be an extension of this basic design.
 | 03 | South from Cave dwelling | "go south" from Cave dwelling | Entered combat with Looting Bandits | "You have entered combat with Looting Bandits"| |   
 | 04 | Attack Looting Bandits  | "Attack" in combat | Looting Bandits die | "You have defeated Looting Bandits" | Score also increases by 100 |    
 | 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |"You are in a room containing a foul odour with bones littered around."| |    
-| 06 | East from Groggs Lair | "go east" from Groggs lair | Entered combat with Grogg |  | |  
-| 07 | Attack Grogg  | "Attack" in combat | Groggs health decreases by 35 |  | |    
-| 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 |  | |    
+| 06 | East from Groggs Lair | "go east" from Groggs lair | Entered combat with Grogg | "You have entered combat with Grogg: King of Trolls" | |  
+| 07 | Attack Grogg: King of Trolls | "Attack" in combat | Groggs health decreases by 35 | "Grogg: King of Trolls health = 65" (decreased by 35) | |    
+| 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 | Grogg deals 5 damage, player health increases by 20 | |    
 | 09 | Rest | "Rest" in combat | Players energy is restored to 100 |  | |  
 | 10 | Attack Grogg until he dies  | "Attack" in combat | Prints message stating that Grogg has died |  | |    
 | 11 | North from Grogg: King of trolls | "go north" Grogg: King of trolls | You have now entered Groggs treasure room |  | |    

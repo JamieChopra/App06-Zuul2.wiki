@@ -69,7 +69,7 @@ The design must be an extension of this basic design.
 | 19 | Search Femtos Lair  | "search" Femtos lair | Found dragonsbane | "You have found Dragonsbane" | |    
 | 20 | South from Femtos disciples | "go south" from Femtos disciples | Combat with samithius | "You have entered combat with Samithius: The God Forger" | |    
 | 21 | Kill Samithius | "Attack" Samithius | You have defeated Samithius | "You have defeated Samithius: The God Forger" | Score increases by 100 |  
-| 22 | Use Dragonsbane on femtos | "Use" in Femto: the eternal room | Femtos health decreases from 500 to 100 | "Femto: The Eternal health = 100" | |    
+| 22 | Use Dragonsbane on Femto | "Use" in Femto: the eternal room | Femtos health decreases from 500 to 100 | "Femto: The Eternal health = 100" | |    
 | 23 | Kill Femto: The eternal | "Attack" Femto: The eternal | Prints end screen message and final score | "Congratulations, you have defeated the dragon femto and have saved the kingdom" | Final Score: 500 |  
 
 ## Game Walkthroughs (Testing 40% of total)

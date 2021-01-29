@@ -55,22 +55,22 @@ The design must be an extension of this basic design.
 | 05 | East from Looting Bandits | "go east" from Looting Bandits | You are now in Groggs lair |"You are in a room containing a foul odour with bones littered around."| |    
 | 06 | East from Groggs Lair | "go east" from Groggs lair | Entered combat with Grogg | "You have entered combat with Grogg: King of Trolls" | |  
 | 07 | Attack Grogg: King of Trolls | "Attack" in combat | Groggs health decreases by 35 | "Grogg: King of Trolls health = 65" (decreased by 35) | |    
-| 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 | Grogg deals 5 damage, player health increases by 20 | |    
-| 09 | Rest | "Rest" in combat | Players energy is restored to 100 |  | |  
-| 10 | Attack Grogg until he dies  | "Attack" in combat | Prints message stating that Grogg has died |  | |    
-| 11 | North from Grogg: King of trolls | "go north" Grogg: King of trolls | You have now entered Groggs treasure room |  | |    
-| 12 | Search Groggs treasure room | "search" in Groggs treasure room | Found armour |  | |  
-| 13 | West from Looting Bandits | "go west" from Looting Bandits | Now standing in the temple of the chosen |  | |    
-| 14 | South from Temple of the chosen | "go south" from Temple of the chosen | Now in combat with Femtos disciples |  | |    
-| 15 | Kill Femtos Disciples | "Attack" Femtos Disciples | You have defeated Femtos disciples |  | |  
-| 16 | West from Femtos disciples  | "go west" from Femtos disciples | Now standing before Roman: The head disciple |  | |    
-| 17 | Kill Roman: The head disciple | "Attack" Roman: The head disciple | Defeated Roman: The head disciple |  | |    
-| 18 | West from Roman: The head disciple | "west" from Roman: The head disciple | Now in femtos lair |  | |  
-| 19 | Search Femtos Lair  | "search" Femtos lair | Found dragonsbane |  | |    
-| 20 | South from Femtos disciples | "go south" from Femtos disciples | Combat with samithius |  | |    
-| 21 | Kill Samithius | "Attack" Samithius | You have defeated Samithius |  | |  
-| 20 | Use Dragonsbane on femtos | "Use" in Femto: the eternal room | Femtos health decreases to 100 |  | |    
-| 21 | Kill Femto: The eternal | "Attack" Femto: The eternal | Prints end screen message and final score |  | |  
+| 08 | Defend | "Defend" in combat | Groggs damage is halved and player healed for 20 | Grogg deals 5 damage (half), player health increases by 20 | |    
+| 09 | Rest | "Rest" in combat | Players energy is restored to 100 | "Player energy = 100" | |  
+| 10 | Attack Grogg until he dies  | "Attack" in combat | Prints message stating that Grogg has died |"You have defeated Grogg: King of Trolls"| Score increases by 100 |    
+| 11 | North from Grogg: King of trolls | "go north" Grogg: King of trolls | You have now entered Groggs treasure room |"You are in Groggs treasure room."| |    
+| 12 | Search Groggs treasure room | "search" in Groggs treasure room | Found armour | "You have found armour" | |  
+| 13 | West from Looting Bandits | "go west" from Looting Bandits | Now standing in the temple of the chosen | "You are outside a temple." | |    
+| 14 | South from Temple of the chosen | "go south" from Temple of the chosen | Now in combat with Femtos disciples |"You have entered combat with Femtos Disciples"| |    
+| 15 | Kill Femtos Disciples | "Attack" Femtos Disciples | You have defeated Femtos disciples | "You have defeated Femtos Disciples" | Score increases by 100 |  
+| 16 | West from Femtos disciples  | "go west" from Femtos disciples | Entered combat with Roman: The head disciple | "You have entered combat with Roman: The Head Disciple" | |    
+| 17 | Kill Roman: The head disciple | "Attack" Roman: The head disciple | Defeated Roman: The head disciple |"You have defeated Roman: The Head Disciple"| Score increases by 100 |    
+| 18 | West from Roman: The head disciple | "west" from Roman: The head disciple | Now in femtos lair | "You are in the room used to summon Femto: the eternal." | |  
+| 19 | Search Femtos Lair  | "search" Femtos lair | Found dragonsbane | "You have found Dragonsbane" | |    
+| 20 | South from Femtos disciples | "go south" from Femtos disciples | Combat with samithius | "You have entered combat with Samithius: The God Forger" | |    
+| 21 | Kill Samithius | "Attack" Samithius | You have defeated Samithius | "You have defeated Samithius: The God Forger" | Score increases by 100 |  
+| 22 | Use Dragonsbane on femtos | "Use" in Femto: the eternal room | Femtos health decreases from 500 to 100 | "Femto: The Eternal health = 100" | |    
+| 23 | Kill Femto: The eternal | "Attack" Femto: The eternal | Prints end screen message and final score | "Congratulations, you have defeated the dragon femto and have saved the kingdom" | Final Score: 500 |  
 
 ## Game Walkthroughs (Testing 40% of total)
 *To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below.

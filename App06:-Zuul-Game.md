@@ -42,8 +42,7 @@ https://github.com/JamieChopra/App06-Zuul2
 ### UML Class Diagram (20 marks for 10 classes)
 ![Class Diagram](https://github.com/JamieChopra/App06-Zuul2/blob/main/UML%20Class%20Diagram.png)
 The design must be an extension of this basic design.   
-![Basic Design](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App06-classes.jpg)
-*The student should include a more detailed Class Diagram *
+
 ## Black Box Testing (40 marks for 20 Black Box Tests)
 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
